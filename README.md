@@ -1,5 +1,10 @@
 # instinto
 
+[![CI](https://github.com/ElEscribanoSilente/instinto/actions/workflows/ci.yml/badge.svg)](https://github.com/ElEscribanoSilente/instinto/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/instinto)](https://pypi.org/project/instinto/)
+[![Python](https://img.shields.io/pypi/pyversions/instinto)](https://pypi.org/project/instinto/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Red neuronal **zero-deps** para videojuegos. Un archivo, solo stdlib.
 
 - **`Brain`** — MLP denso con pesos planos. `think()` / `act()`.
